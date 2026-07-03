@@ -1,0 +1,28 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: lightblue;
+    margin-top: 100px;
+}
+
+.container{
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.score-box{
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(114, 236, 114);
+}
+
+button{
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

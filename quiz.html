@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Page</title>
+
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Online Quiz</h1>
+
+    <form id="quizForm">
+
+        <div class="question">
+            <h3>1. What does HTML stand for?</h3>
+
+            <label>
+                <input type="radio" name="q1" value="correct">
+                Hyper Text Markup Language
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="wrong">
+                High Text Machine Language
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="wrong">
+                Home Tool Markup Language
+            </label>
+        </div>
+
+        <div class="question">
+            <h3>2. Color of sky?</h3>
+
+            <label>
+                <input type="radio" name="q2" value="wrong">
+                Black
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="correct">
+                Blue
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="wrong">
+                Pink
+            </label>
+        </div>
+
+        <div class="question">
+            <h3>3. who is poorani?</h3>
+
+            <label>
+                <input type="radio" name="q3" value="correct">
+                Good girl
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="wrong">
+                Bad girl
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="wrong">
+                Metal girl
+            </label>
+        </div>
+
+        <button type="button" onclick="submitQuiz()">
+            Submit Quiz
+        </button>
+
+    </form>
+</div>
+
+<script src="quiz.js">
+
+</script>
+
+</body>
+</html>
